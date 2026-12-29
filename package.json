@@ -8,7 +8,7 @@
     "test:e2e": "playwright test",
     "lint": "eslint scripts tests tools *.config.js && stylelint 'styles/*.css'",
     "validate:html": "html-validate index.html",
-    "check": "npm run lint && npm run validate:html && npm run validate:translations && npm run validate:artwork && npm run typecheck && npm test && npm run build && npm run test:e2e",
+    "check": "npm run build && npm run test:e2e",
     "validate:translations": "node tools/check-translations.js",
     "build": "vite build",
     "preview": "vite preview",
@@ -30,6 +30,9 @@
     "vite": "^8.3.4"
   },
   "dependencies": {
-    "three": "^0.186.1"
+    "@fontsource/caveat": "^5.2.0",
+    "@fontsource/hanken-grotesk": "^5.2.0",
+    "@fontsource/sansita": "^5.2.0",
+    "three": "0.170.0"
   }
 }

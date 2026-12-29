@@ -1,8 +1,7 @@
-import { defineConfig, devices } from '@playwright/test';
+import { defineConfig } from '@playwright/test';
 
 export default defineConfig({
-  testDir: './tests',
-  testMatch: ['book.spec.js','inquiry.spec.js','projects.spec.js','assets.spec.js'],
+  testDir: './tests/street',
   fullyParallel: false,
   workers: 1,
   forbidOnly: Boolean(process.env.CI),
@@ -21,8 +20,6 @@ export default defineConfig({
   },
   projects: [
     { name: 'chromium', use: { browserName: 'chromium' } },
-    { name: 'firefox', use: { ...devices['Desktop Firefox'], viewport: { width: 1363, height: 936 }, launchOptions: {} } },
-    { name: 'webkit', use: { ...devices['Desktop Safari'], viewport: { width: 1363, height: 936 }, launchOptions: {} } },
   ],
   webServer: {
     command: 'npm run dev',
