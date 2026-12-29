@@ -136,7 +136,7 @@ function measure() {
     else if (narrow) f.y1 = Math.max(H * .42, H - box.height - 48);
     else if (e.classList.contains('r')) f.x1 = box.left - 20; else f.x0 = box.right + 20;
     const uw = (f.x1 - f.x0) / vw, uh = (f.y1 - f.y0) / H, tan = Math.tan(s.fov * Math.PI / 360), n = Math.hypot(...s.from);
-    const need = narrow ? (wide ? .42 : .84) : 1; // a phone crops tighter, and shows only the middle of the street
+    const need = narrow ? (wide ? .42 : .84) : clamp((f.x1 - f.x0) / 620, .72, 1); // a phone crops tighter, and shows only the middle of the street
     const dist = Math.max(s.box[1] / (2 * tan * uh), s.box[0] * need / (2 * tan * (vw / H) * uw));
     const hold = Math.min(h, vh);
     return { ...s, key: e.dataset.key, a: y + hold / 2 - vh / 2, b: y + h - hold / 2 - vh / 2, dist, eye: s.aim.map((v, i) => v + s.from[i] / n * dist), shift: [(f.x0 + f.x1) / 2 / vw - .5, (f.y0 + f.y1) / 2 / H - .5] };

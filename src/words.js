@@ -12,7 +12,7 @@ export const SR = {
   j1: 'Zato pravim sajtove, deo po deo.', j2: 'Prvo ime, da se zna ko je unutra.', j3: 'Zatim radovi, sakupljeni sa svih strana i lepo osvetljeni.', j4: 'Radno vreme i mapa, da dođu pravog dana.', j5: 'I jedno dugme od kog zvoni njegov telefon.', j6: 'Pozovite Petra',
   k1: 'Sada stavite svoje ime na tablu.', k2: 'Naziv firme', k3: 'Čime se bavite', k4: 'Tenda', k5: 'Jedna uplata za kompletan sajt: usluge, slike, radno vreme, mapa i kontakt.', k6: 'Tražite besplatnu skicu', k7: 'Vidite kako bi mogao da izgleda pre nego što bilo šta platite. Za domen i hosting me pitajte.',
   l1: 'Koji je problem u vašoj ulici?', l2: 'Deset i petnaest uveče. Telefon se javlja, zadaci su rešeni, a stolice se prodaju.',
-  m1: 'Telefon', m2: 'Zakažite 20 minuta o GLAS AI', m3: 'Ispit', m4: 'Škole: zakažite demo za Spremni', m5: 'Prazan izlog',
+  m1: 'Telefon', m2: 'Zakažite 20 minuta o GLAS AI', m3: 'Ispit', m4: 'Škole: zakažite demo za Spremni', m5: 'Prazan izlog',
   o1: 'Beograd', o2: 'Ulica i ljudi u njoj su izmišljeni. Proizvodi su pravi.',
 };
 
